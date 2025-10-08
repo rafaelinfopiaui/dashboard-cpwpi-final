@@ -82,7 +82,7 @@ def carregar_dados():
 # --- 4. Páginas da Aplicação ---
 
 st.sidebar.title("🚀 Navegação")
-pagina = st.sidebar.radio("Escolha uma página:", ["Dashboard ao Vivo", "Analisador Individual"])
+pagina = st.sidebar.radio("Escolha uma Modelo de Análise:", ["Dashboard ao Vivo", "Analisador Individual"])
 
 if pagina == "Dashboard ao Vivo":
     if os.path.exists("banner_home-CPWeekendPiaui2-2.png"):
