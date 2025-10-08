@@ -180,8 +180,9 @@ elif pagina == "Analisador Individual":
 # --- 5. Barra Lateral ---
 st.sidebar.markdown("---")
 st.sidebar.success("Modelo de Demonstração Ativo!")
-st.sidebar.info("Este é um projeto educacional desenvolvido para fins de demonstração.")
+#st.sidebar.info("Este é um projeto educacional desenvolvido para fins de demonstração.")
 
 st.sidebar.markdown("### Sobre o Projeto")
 st.sidebar.markdown(f"**Desenvolvimento:** Equipe do Projeto de Extensão do Curso de Bacharelado em Engenharia de Computação com IA do Centro Universitário Tecnológico de Teresina - UNI-CET")
-
+st.sidebar.markdown("\n### Equipe de Desenvolvimento\n- Rafael Oliveira \n- Ailton Medeiros \n- Lais Eulálio \n- Antônio Wilker \n- Isaac Aragão \n- Paula Iranda")
+st.sidebar.markdown("\n### Docente Orientador \n- Prof. Dr. Artur Felipe da Silva Veloso")
